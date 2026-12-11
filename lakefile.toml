@@ -1,0 +1,6 @@
+name = "VeLaw"
+version = "0.1.0"
+defaultTargets = ["VeLaw"]
+
+[[lean_lib]]
+name = "VeLaw"

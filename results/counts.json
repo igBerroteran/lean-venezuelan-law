@@ -1,0 +1,32 @@
+{
+  "snapshot_date": "2026-12-10",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "constitution": {
+    "articles": 350,
+    "internal_refs": 3,
+    "resolved": 3,
+    "dangling": 0,
+    "dangling_list": []
+  },
+  "gazettes": {
+    "total_gazette_rows": 7341,
+    "unique_numeric_gazettes": 7247,
+    "date_from": "1999-01-06",
+    "date_to": "2026-11-30",
+    "extraordinary_published_since_2012": 798,
+    "unpublished_extraordinary_gaps": 124,
+    "unpublished_extraordinary_total": 232,
+    "refs_total": 1130,
+    "refs_resolved": 975,
+    "refs_to_unpublished_extraordinary": 16,
+    "refs_to_future_date": 2,
+    "refs_missing_since_1999": 91,
+    "refs_pre_1999": 46,
+    "refs_by_relation": {
+      "cita": 450,
+      "corrige": 271,
+      "reforma": 219,
+      "deroga": 190
+    }
+  }
+}

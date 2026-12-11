@@ -1,0 +1,6 @@
+.lake/
+build/
+__pycache__/
+*.pyc
+.env
+data/constitucion_1999.html

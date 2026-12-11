@@ -1,0 +1,24 @@
+name: Lean 4 Kernel Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Check for forbidden escape hatches
+        run: |
+          if grep -rnE '\b(sorry|admit|native_decide|axiom)\b' VeLaw/; then
+            echo "Forbidden keyword found in VeLaw/"
+            exit 1
+          fi
+      - name: Build and verify all theorems in Lean 4 kernel
+        run: lake build VeLaw
